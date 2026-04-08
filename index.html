@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f4c81">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Лаконичное приложение для заметок и напоминаний.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/icon-152.png">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Мои заметки</title>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Личный блокнот</p>
+        <h1>Заметки и напоминания</h1>
+        <p class="hero-text">
+          Записывайте важные мысли, держите список дел под рукой и возвращайтесь к
+          нужным задачам в удобный момент.
+        </p>
+      </div>
+      <div class="hero-status">
+        <span id="server-mode" class="status-pill muted">Проверяем сервер…</span>
+        <span id="connection-status" class="status-pill">Сеть активна</span>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <button type="button" class="nav-link active" data-page="home">Главная</button>
+      <button type="button" class="nav-link" data-page="about">О приложении</button>
+    </nav>
+
+    <main id="app-content" class="content-frame" aria-live="polite">
+      <section class="skeleton">
+        <div class="skeleton-line large"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line short"></div>
+      </section>
+    </main>
+
+    <footer class="control-bar">
+      <div class="push-controls">
+        <button id="enable-push" type="button" class="action-button primary">
+          Включить уведомления
+        </button>
+        <button id="disable-push" type="button" class="action-button ghost" hidden>
+          Отключить уведомления
+        </button>
+      </div>
+      <p class="helper-text">
+        Все важное в одном месте.
+      </p>
+    </footer>
+  </div>
+
+  <div id="toast-region" class="toast-region" aria-live="assertive" aria-atomic="true"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "notes-app-pwa",
+  "version": "1.0.0",
+  "description": "Практики 13-17: PWA заметки с HTTPS, WebSocket и push-уведомлениями",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "dev:https": "node server.js --https",
+    "setup:https": "node scripts/setup-https.js",
+    "check:http": "node scripts/smoke-check.js",
+    "check:https": "node scripts/smoke-check.js --https"
+  },
+  "keywords": [
+    "pwa",
+    "service-worker",
+    "push",
+    "socket.io"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1",
+    "web-push": "^3.6.7"
+  }
+}

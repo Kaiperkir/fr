@@ -1,0 +1,50 @@
+<section class="panel-grid">
+  <article class="card-panel">
+    <h2>Быстрая заметка</h2>
+    <form id="note-form" class="form-grid" novalidate>
+      <div class="field">
+        <label for="note-input">Текст заметки</label>
+        <input
+          id="note-input"
+          type="text"
+          maxlength="240"
+          placeholder="Например: Купить продукты"
+          required
+        >
+      </div>
+      <div class="action-row">
+        <button type="submit" class="action-button primary">Добавить</button>
+      </div>
+    </form>
+  </article>
+
+  <article class="card-panel">
+    <h2>Заметка с напоминанием</h2>
+    <form id="reminder-form" class="form-grid" novalidate>
+      <div class="field-row">
+        <div class="field span-7">
+          <label for="reminder-text">Текст напоминания</label>
+          <input
+          id="reminder-text"
+          type="text"
+          maxlength="240"
+          placeholder="Например: Позвонить клиенту"
+          required
+        >
+        </div>
+        <div class="field span-5">
+          <label for="reminder-time">Напомнить в</label>
+          <input id="reminder-time" type="datetime-local" required>
+        </div>
+      </div>
+      <div class="action-row">
+        <button type="submit" class="action-button success">Запланировать</button>
+      </div>
+    </form>
+  </article>
+
+  <article class="card-panel">
+    <h3>Список заметок</h3>
+    <ul id="notes-list" class="notes-list"></ul>
+  </article>
+</section>

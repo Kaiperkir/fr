@@ -1,0 +1,11 @@
+node_modules/
+certs/*.pem
+certs/*.key
+certs/*.crt
+certs/*.cnf
+certs/*.csr
+certs/*.srl
+vapid-keys.json
+_pdf_text/
+logs/
+*.pdf
